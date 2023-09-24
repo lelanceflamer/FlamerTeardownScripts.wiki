@@ -1,0 +1,2 @@
+100% made by Le lance Flamer (me).
+All of the code put in this repository is free to use if credited exactly how it is in the original code. If no credits are in the code, you can use the code freely, without any credit (but you still can credit if you want to).
